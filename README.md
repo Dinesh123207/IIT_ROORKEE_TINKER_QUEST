@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="IIT_ROORKEE_TINKER_QUEST — Project Banner" />
+</p>
+
 # IIT Roorkee Tinker Quest Project
 
 ## Detailed Summary
